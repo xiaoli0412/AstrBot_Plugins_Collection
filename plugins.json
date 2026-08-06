@@ -13251,5 +13251,18 @@
     "desc": "过滤消息段中的think",
     "repo": "https://github.com/zgojin/astrbot_plugin_thinkTags",
     "category": "utilities"
+  },
+  "astrbot_plugin_subnexus": {
+    "display_name": "SubNexus",
+    "desc": "面向 SUB2API 的 AstrBot 运维控制插件，提供签名保护的运营数据读取、脱敏 AI 分析、报告调度，以及严格双重确认的受控写操作。",
+    "author": "xiaoli0412",
+    "repo": "https://github.com/xiaoli0412/astrbot_SubNexus",
+    "tags": [
+      "sub2api",
+      "运维",
+      "监控",
+      "报告"
+    ],
+    "social_link": "https://github.com/xiaoli0412"
   }
 }
